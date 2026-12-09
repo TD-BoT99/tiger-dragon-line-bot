@@ -1,0 +1,16 @@
+name = "tiger-dragon-bot"
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Secrets (ตั้งด้วย: wrangler secret put NAME)
+# LINE_CHANNEL_SECRET
+# LINE_CHANNEL_ACCESS_TOKEN
+# SUPABASE_URL
+# SUPABASE_SERVICE_ROLE_KEY
+# ADMIN_LINE_USER_IDS   (คั่นด้วย comma)
+# ALLOWED_GROUP_IDS     (คั่นด้วย comma, ว่าง = อนุญาตทุกกลุ่ม)
+
+[vars]
+APP_NAME = "TigerDragon"
+TZ = "Asia/Bangkok"
